@@ -1,8 +1,14 @@
 <div align="center">
 
-<img src="./assets/entropy.svg" width="100%" alt="ENTROPY — Avenash, Intelligence, Mathematics, Computation" />
+<img src="./assets/prometheus.webp" width="100%" alt="Renaissance-inspired artwork depicting the meeting of human and machine intelligence" />
 
-*Exploring the boundary between the known and the computable.*
+# P R O M E T H E U S
+
+**A V E N A S H &nbsp; V.**
+
+`HUMANITY × MACHINE`
+
+*Between human curiosity and machine intelligence.*
 
 [LinkedIn](https://www.linkedin.com/in/avenash-v-main) · [Medium](https://medium.com/@avenash.dev) · [Stack Overflow](https://stackoverflow.com/users/32703014/avenash-v) · [Email](mailto:avenash.dev@gmail.com)
 
@@ -10,13 +16,13 @@
 
 ---
 
-### 01 / Identity
+### I. — The Pursuit of Knowledge
 
 I'm **Avenash**, a software developer exploring the intersection of artificial intelligence, mathematics and computational systems.
 
 I enjoy understanding how systems work beneath their abstractions, building experiments and turning theoretical ideas into working software.
 
-### 02 / Research directions
+### II. — Research & Inquiry
 
 | Domain | Current interests |
 | :--- | :--- |
@@ -25,7 +31,7 @@ I enjoy understanding how systems work beneath their abstractions, building expe
 | Data engineering | Dataset cleaning, pattern discovery and predictive modelling |
 | Computational systems | Algorithms, operating systems and numerical simulations |
 
-### 03 / Engineering
+### III. — The Art of Engineering
 
 **Programming:** Python · Java · JavaScript · TypeScript
 
@@ -35,15 +41,17 @@ I enjoy understanding how systems work beneath their abstractions, building expe
 
 **Currently developing:** Rust · C++ · Linux · Data structures and algorithms
 
-### 04 / Experiments
+### IV. — The Experiments
 
 - **Quantum and cryptography** — exploring mathematical foundations and quantum approaches.
 - **AI-assisted learning** — investigating exam-pattern modelling, document-grounded study tools and prediction evaluation.
 - **ENTROPY** — a reproducible experiment in mathematical visualization.
 
-### 05 / Behind the artwork
+### V. — ENTROPY / A Study in Chaos
 
-The header is generated from the Lorenz system, a classical example of deterministic chaos.
+<img src="./assets/entropy.svg" width="100%" alt="Animated Lorenz attractor experiment" />
+
+This mathematical artwork is generated from the Lorenz system, a classical example of deterministic chaos.
 
 ```text
 dx/dt = σ(y − x)
@@ -65,7 +73,9 @@ python scripts/generate_entropy.py
 
 <div align="center">
 
-`ENTROPY / 001 — AN ONGOING EXPERIMENT`
+*Ars longa, vita brevis.*
+
+`PROMETHEUS / AN ONGOING INQUIRY`
 
 [Discord](https://discord.com/users/998887680089792544) · [Reddit](https://www.reddit.com/user/Practical-Section325/) · [Quora](https://www.quora.com/profile/Avenash-V-1) · [Instagram](https://www.instagram.com/violet_star_005)
 
