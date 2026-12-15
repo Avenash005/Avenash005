@@ -33,6 +33,16 @@ I enjoy understanding how systems work beneath their abstractions, building expe
 
 ### III. — The Art of Engineering
 
+<div align="center">
+
+<img src="./assets/thinker.gif" width="100%" alt="The Thinker surrounded by animated golden mathematical computations" />
+
+**Folio III — The Architecture of Thought**
+
+*From the silence of thought emerges the architecture of intelligence.*
+
+</div>
+
 **Programming:** Python · Java · JavaScript · TypeScript
 
 **Application development:** Node.js · Express · FastAPI · Flask
