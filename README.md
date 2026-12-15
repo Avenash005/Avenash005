@@ -23,14 +23,40 @@ I'm a software developer interested in artificial intelligence, quantum computin
 
 <img src="./assets/mathematics.svg" width="100%" alt="The Mathematics of Existence" />
 
-## Technical Skills
+## Technical Skills & Interests
 
-| Area | Technologies |
-| :--- | :--- |
-| Languages | Python, Java, JavaScript, TypeScript |
-| Frameworks & runtime | FastAPI, Flask, Express, Node.js |
-| Data & computing | Pandas, NumPy |
-| Currently learning | Rust, C++, Linux, data structures and algorithms |
+<table width="100%">
+<tr>
+<th width="50%" align="left">Technical Skills</th>
+<th width="50%" align="left">Interests & Exploration</th>
+</tr>
+<tr>
+<td valign="top">
+
+**Languages** — Python, Java, JavaScript, TypeScript
+
+**Frameworks** — FastAPI, Flask, Express, Node.js
+
+**Data & AI** — Pandas, NumPy, dataset cleaning, model training
+
+**Currently learning** — Rust, C++, Linux, DSA
+
+</td>
+<td valign="top">
+
+**Creative technology** — Blender, Unreal Engine
+
+**Science & mathematics** — Physics, mathematics, statistics and probability
+
+**Hardware** — Raspberry Pi
+
+**Community** — Hackathons, professional networking
+
+**Personal interests** — History, chess, travelling
+
+</td>
+</tr>
+</table>
 
 ## Projects & Experiments
 
