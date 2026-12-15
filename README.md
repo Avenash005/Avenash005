@@ -62,9 +62,13 @@ I'm a software developer interested in artificial intelligence, quantum computin
 
 <img src="./assets/thinker.gif" width="100%" alt="The Thinker surrounded by animated mathematical computations" />
 
-- **AI-assisted learning system** — exploring exam-pattern analysis, question prediction and adaptive learning.
-- **Quantum computing & cryptography** — exploring quantum algorithms and mathematical foundations.
-- **ENTROPY** — a reproducible visualization of deterministic chaos using the Lorenz system. [View generator](./scripts/generate_entropy.py).
+| Project | Development status | Purpose & progress |
+| :--- | :--- | :--- |
+| Quantum | Core objective achieved · Expanding | Quantum computing research; original objective completed, with further practical applications planned. |
+| VIO | Core implementation complete | Main project implementation completed. |
+| [Neuro](https://github.com/Avenash005/Neuro) | Ongoing | Extensible AI workspace and personal second brain for knowledge management, research, study and grounded AI assistance. |
+| AI-assisted exam preparation | Planned | Subject-specific study materials, previous papers and exam blueprints; mock tests, question-pattern prediction and post-exam evaluation to improve future predictions. |
+| ENTROPY | Working experiment | Reproducible Lorenz-system visualization. [View generator](./scripts/generate_entropy.py). |
 
 <img src="./assets/entropy.svg" width="100%" alt="Animated Lorenz attractor" />
 
