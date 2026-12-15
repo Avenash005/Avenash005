@@ -23,7 +23,7 @@ I'm **Avenash**, a software developer exploring the intersection of artificial i
 I enjoy understanding how systems work beneath their abstractions, building experiments and turning theoretical ideas into working software.
 
 ### II. — Research & Inquiry
-
+<img src="./assets/mathematics.svg" width="100%" alt="The Mathematics of Existence" />
 | Domain | Current interests |
 | :--- | :--- |
 | Quantum computation | Quantum algorithms, elliptic-curve cryptography |
