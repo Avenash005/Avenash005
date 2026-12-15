@@ -64,10 +64,11 @@ I'm a software developer interested in artificial intelligence, quantum computin
 
 | Project | Development status | Purpose & progress |
 | :--- | :--- | :--- |
-| Quantum | Core objective achieved · Expanding | Quantum computing research; original objective completed, with further practical applications planned. |
-| VIO | Core implementation complete | Main project implementation completed. |
+| [Quantum](https://github.com/Avenash005/QuantumComputing_AI_And_LLM_Research) | Core objective achieved · Expanding | Quantum computing research; original objective completed, with further practical applications planned. |
+| [VIO](https://github.com/Avenash005/vio)| Core implementation complete | Main project implementation completed. |
 | [Neuro](https://github.com/Avenash005/Neuro) | Ongoing | Extensible AI workspace and personal second brain for knowledge management, research, study and grounded AI assistance. |
 | AI-assisted exam preparation | Planned | Subject-specific study materials, previous papers and exam blueprints; mock tests, question-pattern prediction and post-exam evaluation to improve future predictions. |
+| [Sceneforge](https://github.com/Avenash005/sceneforge)| Planned | Rust-powered AI engine for immersive and interactive web environments. |
 | ENTROPY | Working experiment | Reproducible Lorenz-system visualization. [View generator](./scripts/generate_entropy.py). |
 
 <img src="./assets/entropy.svg" width="100%" alt="Animated Lorenz attractor" />
