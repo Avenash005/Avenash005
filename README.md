@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/prometheus.webp" width="100%" alt="Renaissance-inspired artwork depicting the meeting of human and machine intelligence" />
+<img src="./assets/prometheus.gif" width="100%" alt="Renaissance-inspired artwork depicting the meeting of human and machine intelligence" />
 
 # P R O M E T H E U S
 
